@@ -8,3 +8,6 @@
 [submodule "prakriti"]
 	path = prakriti
 	url = https://github.com/orijitghosh/prakriti
+[submodule "shadshiny"]
+	path = shadshiny
+	url = https://github.com/orijitghosh/shadshiny
